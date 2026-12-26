@@ -293,7 +293,7 @@ HURUF_HTML = f'''<section class="ref" id="huruf"><div class="wrap">
     <h2>Huruf dan tanda aksara Incung</h2>
     <span class="aks" aria-hidden="true">{JUDUL}</span>
     <p class="cat">Klik huruf untuk menambahkannya ke kotak Latin.</p>
-    <p class="cat">Bentuk huruf mengikuti naskah Kerinci dalam proposal awal Unicode (Pandey 2016). Kodenya kode Unicode Rejang, karena Incung belum ada di Unicode.</p>
+    <p class="cat">Bentuk huruf diambil dari font Incoung karya Ridwan Maulana (Writing Tradition Project). Kodenya kode Unicode Rejang, karena Incung belum ada di Unicode.</p>
   </div>
   <h3>Huruf <span class="aks" aria-hidden="true">{HURUF_A}</span><small>18 huruf dasar yang berbunyi a, ditambah huruf a untuk vokal di awal suku kata</small></h3>
   <div class="grid" id="g-wyanjana"></div>
@@ -324,8 +324,8 @@ FAQ = [
      'Setiap huruf Incung berbunyi a. Tanda i ditulis di kanan huruf, tanda e di atas, tanda u dan o di bawah; e dan é memakai tanda yang sama, misalnya Kerinci. Vokal di awal suku kata ditulis dengan huruf a ditambah tanda vokal, misalnya ia. Bunyi ng dan h di akhir suku kata punya tanda sendiri, misalnya rumah; konsonan akhir lainnya dimatikan dengan virama. Bunyi sengau mb, ngg, nd, nj, mp, nt, nc, ngh, dan ngs di depan vokal ditulis dengan satu huruf gugus, misalnya mandi, tempat, dan lintas.',
      f'Setiap huruf Incung berbunyi a. Tanda <b>i</b> ditulis di kanan huruf, tanda <b>e</b> di atas, tanda <b>u</b> dan <b>o</b> di bawah; e dan é memakai tanda yang sama: <i>Kerinci</i> {A_(C_KERINCI)}. Vokal di awal suku kata ditulis dengan huruf a ditambah tanda vokal: <i>ia</i> {A_(C_IA)}. Bunyi <b>ng</b> dan <b>h</b> di akhir suku kata punya tanda sendiri: <i>rumah</i> {A_(C_RUMAH)}; konsonan akhir lainnya dimatikan dengan <b>virama</b>. Bunyi sengau <b>mb, ngg, nd, nj, mp, nt, nc, ngh, ngs</b> di depan vokal ditulis dengan satu <b>huruf gugus</b>: <i>mandi</i> {A_(C_MANDI)}, <i>tempat</i> {A_(C_TEMPAT)}, <i>lintas</i> {A_(C_LINTAS)}.'),
     ('Dari mana bentuk huruf di situs ini?',
-     'Font Tanjung Tanah digambar oleh Mahesa Muhammad Elba dengan goresan bulat yang dicondongkan, mengikuti bentuk huruf dari naskah Kerinci dalam proposal awal Unicode (Pandey 2016), yang bersumber dari Voorhoeve (1970) dan Westenenk (1922). Bentuk huruf Incung beragam antarnaskah dan antardaerah, jadi bentuk di sini adalah salah satu versi. Font ini berlisensi SIL Open Font License 1.1.',
-     'Font <b>Tanjung Tanah</b> digambar oleh Mahesa Muhammad Elba dengan goresan bulat yang dicondongkan, mengikuti bentuk huruf dari naskah Kerinci dalam proposal awal Unicode (Pandey 2016), yang bersumber dari Voorhoeve (1970) dan Westenenk (1922). Bentuk huruf Incung beragam antarnaskah dan antardaerah, jadi bentuk di sini adalah salah satu versi. Font ini berlisensi SIL Open Font License 1.1.'),
+     'Bentuk hurufnya berasal dari font Incoung karya Ridwan Maulana (Writing Tradition Project), yang dirilis dengan lisensi SIL Open Font License 1.1. Bentuknya sama dengan tabel huruf dalam proposal awal Unicode (Pandey 2016), yang bersumber dari naskah (Voorhoeve 1970, Westenenk 1922). Font aslinya menaruh aksara di slot huruf Latin. Situs ini memindahkannya ke kode Unicode Rejang, menggabungkan gugus mpa, nta, nyca, ngha, dan ngsa lewat ligatur, dan menambahkan penempatan tanda vokal otomatis. Karena nama Incoung dicadangkan untuk font aslinya, font turunan ini diberi nama Tanjung Tanah. Bentuk huruf Incung beragam antarnaskah dan antardaerah, jadi bentuk di sini adalah salah satu versi. Font ini berlisensi SIL Open Font License 1.1.',
+     'Bentuk hurufnya berasal dari <b>font Incoung karya Ridwan Maulana</b> (<a href="https://bit.ly/Font_MenulisTradisi">Writing Tradition Project</a>), yang dirilis dengan lisensi SIL Open Font License 1.1. Bentuknya sama dengan tabel huruf dalam proposal awal Unicode (Pandey 2016), yang bersumber dari naskah (Voorhoeve 1970, Westenenk 1922). Font aslinya menaruh aksara di slot huruf Latin. Situs ini memindahkannya ke kode Unicode Rejang, menggabungkan gugus mpa, nta, nyca, ngha, dan ngsa lewat ligatur, dan menambahkan penempatan tanda vokal otomatis. Karena nama <i>Incoung</i> dicadangkan untuk font aslinya, font turunan ini diberi nama <b>Tanjung Tanah</b>. Bentuk huruf Incung beragam antarnaskah dan antardaerah, jadi bentuk di sini adalah salah satu versi. Font ini berlisensi SIL Open Font License 1.1.'),
     ('Apakah aksara Incung punya angka dan tanda baca?',
      'Angka khusus Incung tidak dikenal, jadi angka di alat ini tetap 0–9. Koma, titik, dan tanda baca lain juga ditulis seperti biasa.',
      'Angka khusus Incung tidak dikenal, jadi angka di alat ini tetap 0–9. Koma, titik, dan tanda baca lain juga ditulis seperti biasa.'),
@@ -334,7 +334,7 @@ FAQ = [
      'Ya, gratis. Semua proses berjalan di browser, jadi teks yang diketik dan foto yang diunggah tidak dikirim ke server.'),
 ]
 PEMBUAT_TANYA = 'Siapa yang membuat alih aksara Incung ini?'
-PEMBUAT_TEKS = 'Situs ini dibuat oleh Mahesa Muhammad Elba, yang juga membuat alih aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, Burung, Jawi, Minangkabau, dan Pallawa, serta font Sunda Pasangan, Tambo Alam, Yupa, dan Tanjung Tanah.'
+PEMBUAT_TEKS = 'Situs ini dibuat oleh Mahesa Muhammad Elba, yang juga membuat alih aksara Sunda, Jawa, Kawi, Bali, Batak, Rejang, Lontara, Burung, Jawi, Minangkabau, dan Pallawa, serta font Sunda Pasangan, Tambo Alam, dan Yupa.'
 'Situs ini dibuat oleh Mahesa Muhammad Elba, yang juga membuat alih aksara Sunda, Jawa, Kawi, Bali, dan Batak, serta font Sunda Pasangan.'
 
 daftar = []
@@ -380,7 +380,7 @@ for node in ld['@graph']:
         node['@id'] = 'https://aksara.terus.in/incung/#aplikasi'; node['name'] = 'Alih Aksara Incung'
         node['url'] = 'https://aksara.terus.in/incung/'; node['description'] = DESK; node['image'] = 'https://aksara.terus.in/incung/og.png'
         node['featureList'] = ['Alih aksara Latin ke aksara Incung (Kerinci)', 'Alih aksara aksara Incung ke Latin', 'Tanda vokal, tanda akhir, dan virama',
-                               'Huruf gugus mba, ngga, nda, nyja, mpa, nta, nyca, ngha, ngsa', 'Uraian tiap suku kata', 'Editor gambar aksara Incung', 'Kata-kata Kerinci', 'Font Tanjung Tanah']
+                               'Huruf gugus mba, ngga, nda, nyja, mpa, nta, nyca, ngha, ngsa', 'Uraian tiap suku kata', 'Editor gambar aksara Incung', 'Kata-kata Kerinci', 'Font Tanjung Tanah (turunan font Incoung karya Ridwan Maulana)']
     if node['@type'] == 'FAQPage':
         node['@id'] = 'https://aksara.terus.in/incung/#tanya'
         node['mainEntity'] = [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': t}} for q, t, _ in FAQ] + [
@@ -391,9 +391,9 @@ s = s[:ld_awal] + '\n' + json.dumps(ld, ensure_ascii=False, indent=1) + '\n' + s
 rep('<div class="pamit aks" lang="jv-Java">ꦩꦠꦸꦂ ꦤꦸꦮꦸꦤ꧀<small>Matur nuwun</small></div>\n    <p class="nuhun">kepada Allah dan semua pihak yang mendukung project ini.</p>',
     f'<div class="pamit aks" lang="{LANG}">{TERIMA}<small>Terima kasih</small></div>\n    <p class="nuhun">kepada Allah dan semua pihak yang mendukung project ini.</p>')
 rep('Aksara Jawa di halaman ini ditampilkan dengan font <a href="https://fonts.google.com/noto/specimen/Noto+Sans+Javanese">Noto Sans Javanese</a> (SIL Open Font License 1.1).\n    Ingin menulis aksara lain? Buka <a href="../sunda/">alih aksara Sunda</a>, <a href="../kawi/">alih aksara Kawi</a>, <a href="../bali/">alih aksara Bali</a>, <a href="../batak/">alih aksara Batak</a>, <a href="../rejang/">alih aksara Rejang</a>, <a href="../lontara/">alih aksara Lontara</a>, atau lihat semua aksara di <a href="../">aksara.terus.in</a>.',
-    'Aksara Incung di halaman ini ditampilkan dengan font <a href="fonts/TanjungTanah-Regular.ttf" download>Tanjung Tanah</a> (SIL Open Font License 1.1) dengan kode Unicode Rejang.\n    Ingin menulis aksara lain? Buka alih aksara <a href="../rejang/">Rejang</a>, <a href="../sunda/">Sunda</a>, <a href="../jawa/">Jawa</a>, <a href="../kawi/">Kawi</a>, <a href="../bali/">Bali</a>, <a href="../batak/">Batak</a>, <a href="../lontara/">Lontara</a>, <a href="../burung/">Burung</a>, <a href="../jawi/">Jawi</a>, <a href="../minang/">Minangkabau</a>, <a href="../pallawa/">Pallawa</a>, atau lihat semua aksara di <a href="../">aksara.terus.in</a>.')
+    'Aksara Incung di halaman ini ditampilkan dengan font <a href="fonts/TanjungTanah-Regular.ttf" download>Tanjung Tanah</a>, turunan font Incoung karya Ridwan Maulana (SIL Open Font License 1.1), dengan kode Unicode Rejang.\n    Ingin menulis aksara lain? Buka alih aksara <a href="../rejang/">Rejang</a>, <a href="../sunda/">Sunda</a>, <a href="../jawa/">Jawa</a>, <a href="../kawi/">Kawi</a>, <a href="../bali/">Bali</a>, <a href="../batak/">Batak</a>, <a href="../lontara/">Lontara</a>, <a href="../burung/">Burung</a>, <a href="../jawi/">Jawi</a>, <a href="../minang/">Minangkabau</a>, <a href="../pallawa/">Pallawa</a>, atau lihat semua aksara di <a href="../">aksara.terus.in</a>.')
 rep('<small class="kredit">Font Noto Sans Javanese © The Noto Project Authors, SIL Open Font License 1.1.</small>',
-    '<small class="kredit">Font Tanjung Tanah © 2026 Mahesa Muhammad Elba; Noto Sans Rejang (cadangan) © The Noto Project Authors. Keduanya SIL Open Font License 1.1.</small>')
+    '<small class="kredit">Font Tanjung Tanah: turunan font Incoung © 2016–2023 Ridwan Maulana (Writing Tradition Project), diubah oleh Mahesa Muhammad Elba; Noto Sans Rejang (cadangan) © The Noto Project Authors. Keduanya SIL Open Font License 1.1.</small>')
 s = s.replace('Tulis%20aksara%20Jawa%20lengkap%20dengan%20pasangannya', 'Tulis%20aksara%20Incung%2C%20aksara%20Kerinci')
 s = s.replace('aksara.terus.in%2Fjawa%2F', 'aksara.terus.in%2Fincung%2F')
 

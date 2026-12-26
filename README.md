@@ -22,7 +22,9 @@ Aksara Incung **belum ada di Unicode** (baru ada proposal awal L2/16-074 oleh An
 
 Gugus yang tidak ada di Rejang disimpan sebagai huruf + virama + huruf dan digabung lewat ligatur `rclt`: ma+virama+pa = mpa, na+virama+ta = nta, nya+virama+ca = nyca, nga+virama+ha = ngha, nga+virama+sa = ngsa. Kode Rejang lain (ai, au, eu, ea, n, r, tanda bagian) ditampilkan dengan Noto Sans Rejang.
 
-Bentuk hurufnya mengikuti tabel dalam proposal awal Unicode Kerinci (Pandey 2016), yang bersumber dari naskah (Voorhoeve 1970, Westenenk 1922), digambar ulang dengan goresan bulat yang dicondongkan. Fontnya dibangun oleh `_alat/buat-font.py` dengan FontForge (`fontforge -lang=py -script _alat/buat-font.py`).
+Ragam huruf dan tanda dari font asli memakai pemilih variasi (cmap format 14): ka+FE00, ca+FE00 (bentuk ca dalam L2/16-074), ra+FE00, tanda i+FE00 dan +FE01, virama+FE00.
+
+Glifnya berasal dari font **Incoung** karya Ridwan Maulana ([Writing Tradition Project](https://bit.ly/Font_MenulisTradisi), SIL Open Font License 1.1), yang aslinya menaruh aksara di slot huruf Latin; berkas asli beserta OFL.txt dan FONTLOG.txt-nya ada di `_alat/sumber/`. Bentuknya sama dengan tabel proposal awal Unicode Kerinci (Pandey 2016, L2/16-074). Tanjung Tanah adalah Versi Modifikasinya: glif dipindah ke kode Rejang, gugus digabung lewat ligatur, dan ditambah jangkar tanda vokal. Karena "Incoung" adalah Reserved Font Name, font turunan ini diberi nama Tanjung Tanah. Fontnya dibangun oleh `_alat/buat-font.py` dengan FontForge (`fontforge -lang=py -script _alat/buat-font.py`).
 
 ## Cara kerja
 
@@ -32,7 +34,7 @@ Situs ini hanya berisi HTML, CSS, dan JavaScript biasa. Mesin alih aksara ada di
 
 - **Kode program**: MIT
 - **Materi dan tulisan**: CC BY-NC-SA 4.0
-- **Font Tanjung Tanah**: SIL Open Font License 1.1
+- **Font Tanjung Tanah** (turunan font Incoung karya Ridwan Maulana): SIL Open Font License 1.1
 - **Font Noto Sans Rejang**: SIL Open Font License 1.1, © The Noto Project Authors
 
 Rinciannya ada di [LICENSE](LICENSE).

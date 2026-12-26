@@ -1,0 +1,53 @@
+FONTLOG untuk font IncoungFamily 
+
+Berkas ini menyediakan informasi rinci mengenai perangkat lunak font IncoungFamily.
+Informasi ini harus didistribusikan bersama berkas font IncoungFamily maupun karya turunannya.
+
+Informasi Dasar
+
+IncoungFamily merupakan font berbasis ANSI yang mendukung bahasa-bahasa Nusantara dengan menggunakan slot Unicode Latin untuk ditempati glif aksara daerah.
+
+Dokumentasi dapat Anda temukan di:
+instagram.com/writingtradition.id
+bit.ly/Font_MenulisTradisi
+
+Untuk berkontribusi dalam proyek ini sila hubungi
+ridwanmaul768@gmail.com
+writingtradition.id@gmail.com
+
+Changelog
+
+24 Jan 2023 (Ridwan Maulana)IncoungFamily versi 1.0.4
+- Rilis ulang dalam lisensi Open Font
+
+Mengetahui,
+
+Bila Anda membuat modifikasi atas berkas font ini, tambahkanlah nama Anda (N), surel (E), Website (jika ada) (W), dan deskripsi (D). Daftar ini disusun berdasarkan alfabet.
+
+N: Ridwan Maulana
+E: ridwanmaul768@gmail.com
+W: writingtradition.blogspot.com
+D: Pencipta & pendesain glif awal
+
+Writing Tradition Project adalah proyek penyediaan font aksara-aksara Nusantara yang masih minim pengembangan.
+
+Catatan Versi Modifikasi: Tanjung Tanah
+
+Tanjung Tanah adalah Versi Modifikasi dari IncoungFamily (Incoung-Regular 1.0.4) di atas,
+dibuat untuk situs https://aksara.terus.in/incung/. Karena "Incoung" adalah Reserved Font
+Name, versi ini memakai nama Tanjung Tanah.
+
+26 Des 2026 (Mahesa Muhammad Elba) Tanjung Tanah versi 1.0
+- Glif dipindah dari slot huruf Latin ke kode Unicode Rejang U+A930–U+A953
+  (Incung belum ada di Unicode; Rejang adalah aksara saudaranya)
+- Gugus mpa, nta, nyca, ngha (glif "Ngka"), dan ngsa disimpan sebagai huruf + virama + huruf
+  dan digabung lewat ligatur rclt
+- Ragam ka, ca, ra, tanda i, dan virama memakai pemilih variasi U+FE00–U+FE01 (cmap format 14)
+- Slot huruf Latin dan fitur frac/clig font asli dibuang
+- Ditambah jangkar GPOS (mark-to-base) agar tanda u, e, o, dan ng tepat di tengah huruf
+- Ditambah lingkaran putus-putus (U+25CC)
+- Skala em diubah dari 2048 ke 1000
+
+N: Mahesa Muhammad Elba
+W: https://aksara.terus.in/incung/
+D: Pengodean Unicode Rejang, ligatur gugus, dan penempatan tanda vokal (Tanjung Tanah)

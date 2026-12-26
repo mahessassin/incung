@@ -1,8 +1,12 @@
-Copyright 2026 Mahesa Muhammad Elba (https://aksara.terus.in/incung)
+Copyright (c) <2023>, <Ridwan Maulana> (<bit.ly/Font_MenulisTradisi|writingtradition.id@gmail.com>),
+with Reserved Font Name Incoung
+
+Copyright (c) 2026, Mahesa Muhammad Elba (https://aksara.terus.in/incung),
+modifikasi: font Tanjung Tanah (dipindah ke kode Unicode Rejang, ditambah ligatur gugus dan jangkar tanda vokal).
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://openfontlicense.org
+http://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------
