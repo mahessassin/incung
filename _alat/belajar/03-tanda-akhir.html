@@ -1,0 +1,64 @@
+slug: tanda-akhir
+nama: Tanda akhir dan virama
+label: virama
+nama_panjang: Tanda akhir dan virama: menutup suku kata dengan ng, h, dan konsonan mati
+judul: Tanda Akhir Aksara Incung: Tanda ng, Tanda h, dan Virama
+deskripsi: Pelajaran 3 belajar aksara Incung: tanda akhir ng dan h, virama untuk konsonan mati lainnya termasuk n dan r, contoh nama tempat di Kerinci, dan latihan interaktif. Gratis.
+ajarkan: Tanda akhir dan virama aksara Incung
+ringkas: Hanya dua tanda akhir, untuk <i>ng</i> dan <i>h</i>. Konsonan penutup lainnya dimatikan dengan virama.
+h1: Tanda akhir dan virama
+lead: Banyak suku kata ditutup konsonan, seperti <i>-nung</i> di <i>gunung</i> atau <i>-lak</i> di <i>Siulak</i>. Aksara Incung hanya punya <b>dua tanda akhir</b>, untuk <i>ng</i> dan <i>h</i>. Konsonan penutup lainnya ditulis dengan <b>virama</b>.
+=== isi
+  <section>
+    <h2>Dua tanda akhir</h2>
+    <div class="swara">
+      <div class="huruf"><span class="aks" data-aks="kang"></span><b>kang</b><small><b class="nama">tanda ng</b> · di atas</small>
+        <div class="contoh-baris"><span class="kata" data-w="gunung" data-sorot="&#xA94F;"><i>gunu<mark>ng</mark></i></span><span class="kata" data-w="ladang" data-sorot="&#xA94F;"><i>lada<mark>ng</mark></i></span></div></div>
+      <div class="huruf"><span class="aks" data-aks="kah"></span><b>kah</b><small><b class="nama">tanda h</b> · di kanan</small>
+        <div class="contoh-baris"><span class="kata" data-w="rumah" data-sorot="&#xA952;"><i>ruma<mark>h</mark></i></span><span class="kata" data-w="lidah" data-sorot="&#xA952;"><i>lida<mark>h</mark></i></span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Virama untuk konsonan lainnya</h2>
+    <p>Konsonan penutup selain <i>ng</i> dan <i>h</i> ditulis dengan hurufnya sendiri, lalu dimatikan dengan <b>virama</b> <span class="aks" data-aks="k"></span>. Ini berlaku juga untuk <i>n</i> dan <i>r</i>, yang di aksara Rejang punya tanda sendiri.</p>
+    <div class="kata-baris">
+      <span class="kata" data-w="Siulak" data-sorot="&#xA953;"><i>Siula<mark>k</mark></i><small>kecamatan di Kerinci</small></span>
+      <span class="kata" data-w="bulan" data-sorot="&#xA953;"><i>bula<mark>n</mark></i></span>
+      <span class="kata" data-w="pasar" data-sorot="&#xA953;"><i>pasa<mark>r</mark></i></span>
+      <span class="kata" data-w="kabut" data-sorot="&#xA953;"><i>kabu<mark>t</mark></i></span>
+    </div>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Aksara</th><th>Susunan</th></tr></thead>
+      <tbody>
+        <tr><td><i>Sakti</i></td><td class="aks" data-aks="Sakti"></td><td>sa · ka + virama · ta + tanda i</td></tr>
+        <tr><td><i>Alam</i></td><td class="aks" data-aks="Alam"></td><td>huruf a · la · ma + virama</td></tr>
+        <tr><td><i>Suhat</i></td><td class="aks" data-aks="Suhat"></td><td>sa + tanda u · ha · ta + virama</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="nama"><div class="latihan-kepala"><h3>1 · Bagaimana penutupnya ditulis?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>2 · Baca katanya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Coba sendiri.</b> Tulis nama tempat di Kerinci, misalnya <i>Siulak</i>, <i>Sungai Penuh</i>, atau <i>Kayu Aro</i>.</p>
+      <a class="tombol" href="../../?teks=Sungai%20Penuh#alat">Coba di alat →</a>
+    </div>
+  </section>
+=== skrip
+  const AKHIR = { ng: 'tanda ng', h: 'tanda h' };
+  const PENUTUP = [['gunung', 'ng'], ['ladang', 'ng'], ['rumah', 'h'], ['lidah', 'h'], ['Siulak', 'k'], ['bulan', 'n'], ['pasar', 'r'], ['kabut', 't'], ['beras', 's'], ['jalan', 'n'], ['Alam', 'm'], ['Suhat', 't'], ['penuh', 'h'], ['bintang', 'ng']];
+  kit.tanya(document.getElementById('nama'), PENUTUP.map(([w, z]) => {
+    const j = AKHIR[z] || `${z}a + virama`;
+    return [w, j, ['tanda ng', 'tanda h', `${z === 'n' ? 'r' : 'n'}a + virama`, `${z}a + virama`, 'tanpa tanda'].filter(x => x !== j), `${w} ditutup ${z}, ditulis dengan ${j}`];
+  }), { ket: w => `Dibaca ${w}. Bagaimana konsonan terakhirnya ditulis?` });
+  const KATA = ['gunung', 'ladang', 'rumah', 'lidah', ['Siulak', 'kecamatan di Kerinci'], 'bulan', 'pasar', 'kabut', 'beras', 'jalan', 'penuh', 'bintang', 'hutan', 'ikan', 'ular', 'anak'];
+  const ubah = kit.ubahPola(/(?<=[aiueo])(ng|[hknrtsm])(?=[^aiueo]|$)/, ['ng', 'h', 'k', 'n', 'r', 't', 's', 'm', '']);
+  kit.kata(document.getElementById('baca'), KATA, { ubah });
+  kit.kata(document.getElementById('tulis'), KATA, { mode: 'tulis', ubah });

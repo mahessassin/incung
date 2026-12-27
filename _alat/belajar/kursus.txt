@@ -1,0 +1,21 @@
+slug: incung
+nama: Incung
+sebut: aksara Incung
+lang: kvr-Rjng
+menu_anchor: semboyan
+menu_nama: Kerinci
+kredit: Aksara Incung ditampilkan dengan font <a href="NAIK/fonts/TanjungTanah-Regular.ttf">Tanjung Tanah</a>, turunan font Incoung karya Ridwan Maulana (SIL Open Font License 1.1), dengan kode Unicode Rejang.
+kicker: incung
+h1: Belajar aksara <i>Incung</i>
+lead: Surat incung dari Alam Kerinci, aksara yang hurufnya ditulis condong. Dari mengenal <i>ka ga nga</i> sampai membaca <i>Sakti Alam Kerinci</i>.
+judul: Belajar Aksara Incung (Surat Incung Kerinci) dari Dasar: Huruf, Tanda Vokal, dan Latihan Gratis
+deskripsi: Belajar membaca dan menulis aksara Incung (surat incung) dari Kerinci, Jambi: huruf dasar, tanda vokal, tanda akhir dan virama, huruf gugus sengau, sampai membaca Sakti Alam Kerinci. {N} pelajaran gratis dengan contoh dan latihan interaktif.
+og_desk: Pelajaran gratis aksara Incung (surat incung Kerinci) dengan contoh dan latihan interaktif.
+kursus_desk: Pelajaran gratis membaca dan menulis aksara Incung dari Kerinci: huruf dasar, tanda vokal, tanda akhir ng dan h, virama, huruf gugus mba, ngga, nda, nyja, mpa, nta, nyca, sampai membaca kata-kata Kerinci, dengan latihan interaktif.
+=== isi
+    <p><b>Aksara Incung</b>, disebut juga <i>surat incung</i> atau dalam bahasa Kerinci <i>suhat incoung</i>, adalah aksara orang Kerinci di dataran tinggi Jambi. <i>Incung</i> berarti miring, karena hurufnya ditulis condong. Naskahnya ditulis pada tanduk kerbau, bambu, kulit kayu, dan kertas, berisi tembo, aturan adat, mantra, dan pantun. Aksara ini berkerabat dengan aksara <a href="../../rejang/">Rejang</a> dan <a href="../../lampung/">Lampung</a>.</p>
+    <p>Aksara Incung bersifat <b>silabis</b>: setiap huruf dasarnya sudah berbunyi <i>a</i>. Bunyi lain dibentuk dengan <b>tanda vokal</b>, konsonan penutup dengan <b>tanda akhir</b> atau <b>virama</b>, dan bunyi sengau berpasangan dengan <b>huruf gugus</b>.</p>
+    <div class="catatan">
+      <p><b>Tentang font.</b> Incung belum ada di Unicode, jadi situs ini menulisnya dengan kode Unicode Rejang, aksara saudaranya yang strukturnya sama. Font Tanjung Tanah menampilkan kode itu dengan bentuk Incung. Di tempat lain, teks yang disalin tampil sebagai aksara Rejang.</p>
+      <p><b>Tentang ejaan.</b> Tanda <i>e</i> dipakai untuk e pepet dan é sekaligus. Contoh kata di pelajaran ini sebagian besar kata bahasa Indonesia dan nama di Kerinci, supaya mudah diikuti.</p>
+    </div>

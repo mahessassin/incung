@@ -1,0 +1,54 @@
+slug: kata-kerinci
+nama: Kata-kata Kerinci
+label: sakti alam kerinci
+nama_panjang: Kata-kata Kerinci: Sakti Alam Kerinci, Suhat Incoung, dan Kenduri Sko
+judul: Membaca Aksara Incung: Sakti Alam Kerinci, Suhat Incoung, Kenduri Sko
+deskripsi: Pelajaran 5 belajar aksara Incung: membaca semboyan Sakti Alam Kerinci, Suhat Incoung, Kenduri Sko, Tari Rangguk, Gunung Kerinci, dan Danau Kerinci dalam aksara Incung, dengan latihan interaktif. Gratis.
+ajarkan: Membaca kata dan ungkapan Kerinci dalam aksara Incung
+ringkas: Semua yang sudah dipelajari dipakai untuk membaca semboyan, adat, dan alam Kerinci.
+h1: Kata-kata Kerinci
+lead: Sekarang kamu sudah mengenal huruf dasar, tanda vokal, tanda akhir, dan huruf gugus. Saatnya membaca semboyan, adat, dan nama alam Kerinci dalam aksaranya sendiri.
+=== isi
+  <section>
+    <h2>Semboyan, adat, dan kesenian</h2>
+    <table class="banding">
+      <thead><tr><th>Latin</th><th>Aksara</th><th>Artinya</th></tr></thead>
+      <tbody>
+        <tr><td><i>Sakti Alam Kerinci</i></td><td class="aks" data-aks="Sakti Alam Kerinci"></td><td>Semboyan Kabupaten Kerinci, Jambi.</td></tr>
+        <tr><td><i>Suhat Incoung</i></td><td class="aks" data-aks="Suhat Incoung"></td><td>Surat incung dalam bahasa Kerinci.</td></tr>
+        <tr><td><i>Kenduri Sko</i></td><td class="aks" data-aks="Kenduri Sko"></td><td>Upacara adat terbesar di Kerinci untuk mengukuhkan para pemangku adat dan membersihkan benda pusaka.</td></tr>
+        <tr><td><i>Tari Rangguk</i></td><td class="aks" data-aks="Tari Rangguk"></td><td>Tari tradisional Kerinci; para penari mengangguk-angguk sambil menabuh rebana.</td></tr>
+      </tbody>
+    </table>
+    <p>Perhatikan <i>Sko</i>: <i>s</i> tidak diikuti vokal, jadi ditulis <i>sa</i> + virama, lalu <i>ko</i>. Pada <i>Incoung</i>, suku <i>oung</i> ditulis <i>o</i> pada huruf gugus <i>nyca</i>, lalu huruf a + tanda u + tanda ng.</p>
+  </section>
+
+  <section>
+    <h2>Alam Kerinci</h2>
+    <div class="kata-baris">
+      <span class="kata" data-w="Gunung Kerinci"><i>Gunung Kerinci</i><small>gunung api tertinggi di Indonesia</small></span>
+      <span class="kata" data-w="Danau Kerinci"><i>Danau Kerinci</i></span>
+      <span class="kata" data-w="Sungai Penuh"><i>Sungai Penuh</i><small>kota di Kerinci</small></span>
+    </div>
+  </section>
+
+  <section id="latihan-baca">
+    <h2>Latihan</h2>
+    <div class="latihan" id="baca"><div class="latihan-kepala"><h3>1 · Baca tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="arti"><div class="latihan-kepala"><h3>2 · Apa artinya?</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+    <div class="latihan" id="tulis"><div class="latihan-kepala"><h3>3 · Pilih tulisannya</h3><span class="skor" aria-live="polite"></span></div><div class="isi-latihan"></div></div>
+  </section>
+
+  <section>
+    <div class="coba">
+      <p><b>Selesai!</b> Kamu sudah mengenal semua bagian aksara Incung. Sekarang tulis namamu sendiri, lalu jadikan gambar.</p>
+      <a class="tombol" href="../../#alat">Buka alat alih aksara →</a>
+    </div>
+  </section>
+=== skrip
+  const FRASA = [['Sakti Alam Kerinci', 'semboyan Kabupaten Kerinci'], ['Suhat Incoung', 'surat incung'], ['Kenduri Sko', 'upacara adat terbesar di Kerinci'], ['Tari Rangguk', 'tari sambil menabuh rebana'],
+    ['Gunung Kerinci', 'gunung api tertinggi di Indonesia'], ['Danau Kerinci', 'danau di lembah Kerinci'], ['Sungai Penuh', 'kota di Kerinci']];
+  const ubah = kit.ubahPola(/(?<=[aiueo])(ng|[nkrth])(?=[^aiueo]|$)/i, ['ng', 'n', 'k', 'r', 'h', ''], kit.ubahVokal(['a', 'i', 'u', 'e', 'o']));
+  kit.kata(document.getElementById('baca'), FRASA, { ubah });
+  kit.arti(document.getElementById('arti'), FRASA.slice(0, 4), { jumlah: 4 });
+  kit.kata(document.getElementById('tulis'), FRASA, { mode: 'tulis', ubah });
